@@ -2,4 +2,4 @@
 
 I study mostly through YouTube. Outside of coding, I enjoy drawing and gaming.
 
-Inspired by creators like doctor4t and luxintrus.
+Inspired by creators like Doctor4t and Luxintrus.
