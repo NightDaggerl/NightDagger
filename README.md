@@ -6,4 +6,4 @@ Inspired by creators like Doctor4t and Luxintrus.
 
 
 
-<img width="256" height="256" alt="637469440929051658" src="https://github.com/user-attachments/assets/0e40c326-6dc9-41ec-b977-5b39edf493de" />
+<img width="64" height="64" alt="637469440929051658" src="https://github.com/user-attachments/assets/0e40c326-6dc9-41ec-b977-5b39edf493de" />
